@@ -1,0 +1,11 @@
+/* src/App.css */
+
+/*
+  This file can be kept minimal.
+  The main styling for the application is handled by HomePage.css
+  to ensure the futuristic theme is applied correctly.
+*/
+
+.App {
+  text-align: center; /* This is a default from Create React App, can be removed if not needed */
+}
